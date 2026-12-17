@@ -18,6 +18,9 @@ print('Fim')'''
 r = 'S'
 
 while r == 'S':
-    n = int(input('Digite um número: '))
-    r = str(input('Quer continuar [S/N]: ')).upper()
+    n1 = int(input('Digite o primeiro número: '))
+    n2 = int(input('Digite o segundo número: '))
+    soma = n1 + n2
+    print(f'O resultado da soma é {soma}')
+    r = str(input('Quer continuar? [S/N]: ')).upper()
 print('Fim')
