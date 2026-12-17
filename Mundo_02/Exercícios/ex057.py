@@ -10,7 +10,11 @@ Será que você consegue adivinhar qual foi?''')
 r = int(input('Qual o seu palpite? '))
 
 while r != computador:
-    print('Mais... Tente mais uma vez.')
+    if r < computador:
+        print('Mais... Tente um número maior!')
+    else:
+        print('Mais... Tente um número menor!')
+        
     r = int(input('Qual o seu palpite? '))
 print('Acertou!')
     
