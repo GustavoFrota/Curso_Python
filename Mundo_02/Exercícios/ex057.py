@@ -13,8 +13,8 @@ while r != computador:
     if r < computador:
         print('Mais... Tente um número maior!')
     else:
-        print('Mais... Tente um número menor!')
-        
+        print('Menos... Tente um número menor!')
+
     r = int(input('Qual o seu palpite? '))
 print('Acertou!')
     
