@@ -8,6 +8,7 @@ Acabei de pensar em um número entre 0 e 10.
 Será que você consegue adivinhar qual foi?''')
 
 r = int(input('Qual o seu palpite? '))
+palpites = 0
 
 while r != computador:
     if r < computador:
@@ -15,8 +16,10 @@ while r != computador:
     else:
         print('Menos... Tente um número menor!')
 
+    palpites += 1
+
     r = int(input('Qual o seu palpite? '))
-print('Acertou!')
+print(f'Acertou com {palpites} tentativas! Parabéns!')
     
 
 
