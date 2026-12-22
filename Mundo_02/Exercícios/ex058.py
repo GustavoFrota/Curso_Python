@@ -6,7 +6,7 @@ n2 = int(input('Segundo valor: '))
 r = 0
 
 while r != 5:
-    sleep(3)
+    sleep(2)
     print('''
             [ 1 ] somar
             [ 2 ] multiplicar
@@ -34,8 +34,9 @@ while r != 5:
         n2 = int(input('Segundo valor: '))
         
     elif r == 5:
+        print('Finalizando...')
         sleep(3)
-        print('programa encerrado!')
         
     else:
         print('Opção inválida. Tente novamente')
+print('Fim do programa')
